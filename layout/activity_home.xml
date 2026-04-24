@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="28dp"
+    android:background="#EEF2F7">
+
+    <!-- Title -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Complaint Manager"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#1F2937"
+        android:layout_marginBottom="30dp"/>
+
+    <!-- Add Complaint Button -->
+    <Button
+        android:id="@+id/addComplaint"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:text="Add Complaint"
+        android:textAllCaps="false"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:backgroundTint="#10B981"
+        android:textColor="#FFFFFF"
+        android:layout_marginBottom="15dp"/>
+
+    <!-- View Complaints Button -->
+    <Button
+        android:id="@+id/viewComplaint"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:text="View Complaints"
+        android:textAllCaps="false"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:backgroundTint="#2563EB"
+        android:textColor="#FFFFFF"/>
+
+</LinearLayout>
